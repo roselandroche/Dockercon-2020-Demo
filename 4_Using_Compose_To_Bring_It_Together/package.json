@@ -10,7 +10,7 @@
   "author": "Andrew Crumpler",
   "license": "MIT",
   "dependencies": {
-    "@google-cloud/pubsub": "^1.7.2",
+    "@google-cloud/pubsub": "^5.3.0",
     "mongodb": "^3.5.7"
   },
   "devDependencies": {
